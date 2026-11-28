@@ -1,1 +1,0 @@
-run_id,task_id,baseline,model,model_version,temperature,hardware,started_at,ended_at,workflow_success,required_artifacts,artifacts_present,requirements_total,requirements_traced,seeded_failures,failures_detected,latency_seconds,input_tokens,output_tokens,notes
