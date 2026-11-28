@@ -1,0 +1,6 @@
+{
+  "name": "Student Management System",
+  "description": "Create a complete student management application. Users can add students with name, email, age and course. Users can view all students, search student records, update student details and delete students. Store all student records in MongoDB.",
+  "stack": "React + FastAPI + MongoDB",
+  "generator": "AgentForge AI"
+}

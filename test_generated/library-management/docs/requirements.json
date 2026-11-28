@@ -1,0 +1,47 @@
+[
+  {
+    "id": "R1",
+    "text": "The system must allow librarians to add new books with title, author, ISBN, and total copies via the React frontend and FastAPI backend.",
+    "priority": "high"
+  },
+  {
+    "id": "R2",
+    "text": "The system must provide a search functionality to find books by title, author, or ISBN stored in the MongoDB database.",
+    "priority": "high"
+  },
+  {
+    "id": "R3",
+    "text": "The system must enable librarians to register new library members by collecting their name, email, and phone number.",
+    "priority": "high"
+  },
+  {
+    "id": "R4",
+    "text": "The system must allow librarians to issue available books to registered members and decrement the available copy count.",
+    "priority": "high"
+  },
+  {
+    "id": "R5",
+    "text": "The system must allow librarians to process book returns, update the book's available copy count, and record the return date.",
+    "priority": "high"
+  },
+  {
+    "id": "R6",
+    "text": "The system must automatically calculate and track overdue books based on the established borrowing period.",
+    "priority": "medium"
+  },
+  {
+    "id": "R7",
+    "text": "The FastAPI backend must validate that the ISBN provided during book creation is unique and follows standard formatting rules.",
+    "priority": "medium"
+  },
+  {
+    "id": "R8",
+    "text": "The React frontend must display appropriate error messages when attempting to issue a book with zero available copies.",
+    "priority": "high"
+  },
+  {
+    "id": "R9",
+    "text": "The system must restrict book management, issuing, and returning operations exclusively to authenticated users with librarian roles.",
+    "priority": "high"
+  }
+]

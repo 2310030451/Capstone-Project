@@ -1,0 +1,37 @@
+{
+  "style": "modular client-server architecture",
+  "stack": "React + FastAPI + MongoDB",
+  "components": [
+    {
+      "name": "React Frontend",
+      "responsibility": "User interface and student management"
+    },
+    {
+      "name": "FastAPI Backend",
+      "responsibility": "REST APIs and business logic"
+    },
+    {
+      "name": "MongoDB Database",
+      "responsibility": "Persistent student record storage"
+    },
+    {
+      "name": "Agent Orchestrator",
+      "responsibility": "Coordinate software generation agents"
+    },
+    {
+      "name": "Testing Layer",
+      "responsibility": "Verify generated project files"
+    }
+  ],
+  "data_flow": [
+    "User Prompt",
+    "Requirements",
+    "Architecture",
+    "React Frontend",
+    "FastAPI Backend",
+    "MongoDB",
+    "Testing",
+    "Human Review"
+  ],
+  "requirement_count": 4
+}

@@ -1,0 +1,56 @@
+{
+  "style": "Client-Server Layered Architecture",
+  "stack": "React + FastAPI + MongoDB",
+  "components": [
+    {
+      "name": "React Frontend",
+      "responsibility": "Provides a responsive user interface for receptionists and veterinarians, handling role-based navigation, state management, and consumption of backend REST APIs."
+    },
+    {
+      "name": "FastAPI Backend",
+      "responsibility": "Exposes secure RESTful endpoints, handles business logic, enforces role-based authorization, and validates incoming request payloads using Pydantic."
+    },
+    {
+      "name": "MongoDB Database",
+      "responsibility": "Stores structured documents for users, owners, pets, appointments, medical records, prescriptions, and billing data with high flexibility."
+    },
+    {
+      "name": "Authentication & Authorization Module",
+      "responsibility": "Issues and verifies JWT tokens and enforces role-based access control for veterinarians and receptionists."
+    },
+    {
+      "name": "Testing Suite",
+      "responsibility": "Includes backend unit and integration tests using Pytest and frontend component testing using Jest/React Testing Library."
+    }
+  ],
+  "data_flow": [
+    "The React frontend sends an HTTP request with a JWT token to FastAPI endpoints.",
+    "FastAPI validates the JWT token and checks role-based permissions against the requested resource.",
+    "Pydantic validates the request payload for correct data types and format rules.",
+    "The FastAPI business logic queries or updates MongoDB collections, enforcing constraints like preventing veterinarian double-booking.",
+    "MongoDB returns the document data, which FastAPI serializes and sends back as a JSON response to the React frontend."
+  ],
+  "database_design": [
+    {
+      "collection_or_table": "users",
+      "purpose": "Stores system users including veterinarians and receptionists, with authentication credentials and role definitions."
+    },
+    {
+      "collection_or_table": "owners_and_pets",
+      "purpose": "Stores pet owner contact details alongside registered pet demographics and physical characteristics."
+    },
+    {
+      "collection_or_table": "appointments",
+      "purpose": "Stores appointment schedules linking pets, owners, and specific veterinarians to prevent double-booking."
+    },
+    {
+      "collection_or_table": "medical_records",
+      "purpose": "Maintains veterinary examination notes, diagnoses, and visit history for each pet."
+    },
+    {
+      "collection_or_table": "prescriptions_and_billing",
+      "purpose": "Records prescribed medications and itemized bills for services rendered during pet visits."
+    }
+  ],
+  "requirement_count": 10
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "R1",
+    "text": "The system must support distinct user roles for veterinarians and receptionists with restricted access permissions.",
+    "priority": "high"
+  },
+  {
+    "id": "R2",
+    "text": "The system must allow receptionists to register new pet owners and pets with valid contact and demographic details.",
+    "priority": "high"
+  },
+  {
+    "id": "R3",
+    "text": "The system must allow booking and cancellation of appointments linked to specific veterinarians and time slots.",
+    "priority": "high"
+  },
+  {
+    "id": "R4",
+    "text": "The system must prevent double-booking of veterinarians for overlapping appointment time slots.",
+    "priority": "high"
+  },
+  {
+    "id": "R5",
+    "text": "The system must enable veterinarians to create, update, and view medical records and prescriptions for examined pets.",
+    "priority": "high"
+  },
+  {
+    "id": "R6",
+    "text": "The system must generate itemized bills for services rendered and prescriptions provided during a visit.",
+    "priority": "medium"
+  },
+  {
+    "id": "R7",
+    "text": "The system must maintain and display a complete appointment and medical history for each registered pet.",
+    "priority": "medium"
+  },
+  {
+    "id": "R8",
+    "text": "The backend APIs must validate all incoming request payloads against strict data type and format rules.",
+    "priority": "high"
+  },
+  {
+    "id": "R9",
+    "text": "The frontend application must be responsive and fully integrated with all backend REST APIs.",
+    "priority": "high"
+  },
+  {
+    "id": "R10",
+    "text": "The system must secure all API endpoints using token-based authentication and role-based authorization.",
+    "priority": "high"
+  }
+]

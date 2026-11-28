@@ -1,0 +1,6 @@
+{
+  "name": "Pet Clinic Management System",
+  "description": "Build a complete pet clinic management system. Include veterinarian and receptionist roles, pet and owner registration, appointment booking and cancellation, veterinarian schedules, medical records, prescriptions, billing, and appointment history. Create a responsive frontend, backend APIs, database models, input validation, and project documentation. Connect all frontend features to the backend.",
+  "stack": "React + FastAPI + MongoDB",
+  "generator": "AgentForge AI"
+}

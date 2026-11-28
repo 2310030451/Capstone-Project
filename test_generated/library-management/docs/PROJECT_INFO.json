@@ -1,0 +1,6 @@
+{
+  "name": "Library Management Portal",
+  "description": "Build a library management portal where librarians can add books, search books, register members, issue books, return books, and track overdue books. Include a React frontend, FastAPI backend, and MongoDB database.",
+  "stack": "React + FastAPI + MongoDB",
+  "generator": "AgentForge AI"
+}

@@ -1,0 +1,52 @@
+{
+  "style": "Client-Server Architecture with RESTful APIs",
+  "stack": "React + FastAPI + MongoDB",
+  "components": [
+    {
+      "name": "React Frontend SPA",
+      "responsibility": "Provides the user interface for librarians to manage books, members, search catalogs, and handle book issue/return operations with role-based view controls."
+    },
+    {
+      "name": "FastAPI Backend Service",
+      "responsibility": "Exposes REST endpoints, handles business logic for issuing/returning books, tracks overdue items, validates unique ISBNs, and enforces JWT-based librarian authentication."
+    },
+    {
+      "name": "MongoDB Database",
+      "responsibility": "Persists collections for books, members, transactions, and librarian users with indexing for efficient search and relationship tracking."
+    },
+    {
+      "name": "Frontend Testing Suite",
+      "responsibility": "Unit and integration tests using Jest and React Testing Library to validate UI components, form validations, and error states."
+    },
+    {
+      "name": "Backend Testing Suite",
+      "responsibility": "API endpoint and business logic tests using Pytest and HTTPX to ensure correct handling of book issuance, returns, and validation rules."
+    }
+  ],
+  "data_flow": [
+    "Librarian authenticates through the React frontend, receiving a JWT token stored securely for subsequent API requests.",
+    "Frontend sends HTTP requests (e.g., adding books, searching, issuing) with the JWT to the FastAPI backend.",
+    "FastAPI validates the request payload (including ISBN formatting/uniqueness), checks user roles, and queries or updates the MongoDB database.",
+    "Database executes the operation and returns the result to FastAPI.",
+    "FastAPI responds with appropriate JSON data or error messages (e.g., zero available copies), which the React frontend renders to the user."
+  ],
+  "database_design": [
+    {
+      "collection_or_table": "users",
+      "purpose": "Stores librarian credentials, roles, and authentication metadata."
+    },
+    {
+      "collection_or_table": "books",
+      "purpose": "Stores book details including title, author, unique ISBN, total copies, and currently available copies."
+    },
+    {
+      "collection_or_table": "members",
+      "purpose": "Stores library member details including name, email, and phone number."
+    },
+    {
+      "collection_or_table": "transactions",
+      "purpose": "Tracks book issue and return records, linking books to members, including issue date, due date, return date, and status."
+    }
+  ],
+  "requirement_count": 9
+}

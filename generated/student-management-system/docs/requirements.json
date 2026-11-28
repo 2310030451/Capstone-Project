@@ -1,0 +1,22 @@
+[
+  {
+    "id": "R1",
+    "text": "Create a complete student management application",
+    "priority": "medium"
+  },
+  {
+    "id": "R2",
+    "text": "Users can add students with name, email, age and course",
+    "priority": "medium"
+  },
+  {
+    "id": "R3",
+    "text": "Users can view all students, search student records, update student details and delete students",
+    "priority": "medium"
+  },
+  {
+    "id": "R4",
+    "text": "Store all student records in MongoDB",
+    "priority": "medium"
+  }
+]
